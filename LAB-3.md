@@ -10,10 +10,12 @@
 ![image](https://user-images.githubusercontent.com/105681693/172434691-d666a0d2-3572-4a74-af63-654d83368188.png)
  
 ## 3. EXPLICACIÓN DEL PROCESO:
+
 ![image](https://user-images.githubusercontent.com/105696051/172500529-afaaf102-396a-48fb-bdca-9b81fd665769.png)
 
 
 En el siguiente circuito mixto lo primero que se va a hacer es identificar los nodos principales donde se va a hallar los respectivos voltajes pedidos.
+
 ![image](https://user-images.githubusercontent.com/105696051/172501652-feb632a5-2b0c-4a53-8f9d-d291ff8343e1.png)
 
 A continuación se va a hacer los calculos utilizando la ley de corrientes de Kirchhoff para hallar los dos voltajes.
