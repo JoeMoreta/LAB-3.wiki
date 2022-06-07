@@ -1,7 +1,10 @@
 # Informe Laboratorio 3
 ## 1. OBJETIVOS:
 ### 1.1 Objetivo general:
+* Realizar una simulación utilizando un circuito y así comprobar resultados con el análisis de nodos
 ### 1.2 Objetivos específicos:
+* Explicar en qué consiste el método del voltaje en nodos mediante la ley de la corriente de Kirchhoff.
+* Comparar y analizar el valor de cada medición de voltajes obtenidos en cada nodo.
 ## 2. MARCO TEÓRICO:
 
 ![image](https://user-images.githubusercontent.com/105681693/172434691-d666a0d2-3572-4a74-af63-654d83368188.png)
