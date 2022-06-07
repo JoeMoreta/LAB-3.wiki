@@ -10,12 +10,11 @@
 ![image](https://user-images.githubusercontent.com/105681693/172434691-d666a0d2-3572-4a74-af63-654d83368188.png)
  
 ## 3. EXPLICAIÓN DEL PROCESO:
-### 3.1 Verificar nos Nodos del circuito mixto:
-![image](https://user-images.githubusercontent.com/105681693/172435692-775ac69c-83a4-4ca9-8390-b350dbbe1022.png)
+![image](https://user-images.githubusercontent.com/105696051/172441971-6e4b1c1e-6afd-498f-8003-d30ae84481fd.png)
 
-### 3.2 Identificamos las intensidades en cada nodo
+En el siguiente circuito mixto lo primero que se va a hacer es identificar los nodos principales donde se va a hallar los respectivos voltajes pedidos.
 
-![image](https://user-images.githubusercontent.com/105681693/172442048-d13a82f6-0479-4035-8ed6-3c9387a5a017.png)
+![image](https://user-images.githubusercontent.com/105696051/172442067-bddcaf1c-c182-4263-bb92-b755701fc51c.png)
 
 ## 4. RESPUESTA A INTERROGANTES Y CÁLCULO DEL ERROR:
 ## 5. VIDEO:
