@@ -26,6 +26,21 @@ Se resuelve el sistema de ecuaciones reemplazando en una aplicación web que res
 ![image](https://user-images.githubusercontent.com/105696051/172442526-cea33753-0d91-4ef0-b55c-e80d7e3cd882.png)
 
 ## 4. RESPUESTA A INTERROGANTES Y CÁLCULO DEL ERROR:
+
+Para dar las respuestas a las interrogantes confirmamos los resultados con el simulador de tinkerkard:
+
+### 4.1 Medición de Voltajes:
+
+![image](https://user-images.githubusercontent.com/105681693/172496352-1d88073f-9636-42b6-ba78-137a77cb4da2.png)
+
+![image](https://user-images.githubusercontent.com/105681693/172496365-fb018cba-e91c-43e6-a21d-dcdc27df6dfa.png)
+
+### 4.2 Medición de Corrientes:
+
+![image](https://user-images.githubusercontent.com/105681693/172496573-5959f586-9525-429b-a33f-ed43ba819d29.png)
+
+![image](https://user-images.githubusercontent.com/105681693/172496589-28ff28d4-a9d8-42bf-a7bf-ea51ef87833b.png)
+
 ## 5. VIDEO:
 ## 6. CONCLUSIONES:
 * La ley de corriente de Kirchhoff es de gran ayuda para entender el método del voltaje en nodos.
