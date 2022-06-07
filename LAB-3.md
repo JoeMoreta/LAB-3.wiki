@@ -13,6 +13,10 @@
 ### 3.1 Verificar nos Nodos del circuito mixto:
 ![image](https://user-images.githubusercontent.com/105681693/172435692-775ac69c-83a4-4ca9-8390-b350dbbe1022.png)
 
+### 3.2 Identificamos las intensidades en cada nodo
+
+![image](https://user-images.githubusercontent.com/105681693/172442048-d13a82f6-0479-4035-8ed6-3c9387a5a017.png)
+
 ## 4. RESPUESTA A INTERROGANTES Y CÁLCULO DEL ERROR:
 ## 5. VIDEO:
 ## 6. CONCLUSIONES:
