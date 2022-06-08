@@ -20,6 +20,7 @@ En el siguiente circuito mixto lo primero que se va a hacer es identificar los n
 
 A continuación se va a hacer los calculos utilizando la ley de corrientes de Kirchhoff para hallar los dos voltajes.
 
+![image](https://user-images.githubusercontent.com/105696051/172506192-0e3117d5-d200-4f1c-8a06-3b7a6d6a947a.png)
 
 Se resuelve el sistema de ecuaciones reemplazando en una aplicación web que resuelve estos problemas.
 
