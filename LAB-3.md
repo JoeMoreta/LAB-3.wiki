@@ -45,6 +45,10 @@ Para dar las respuestas a las interrogantes confirmamos los resultados con el si
 
 ![image](https://user-images.githubusercontent.com/105681693/172496589-28ff28d4-a9d8-42bf-a7bf-ea51ef87833b.png)
 
+### 4.3 Resultados obtenidos para el circuito de la figura 3.1
+
+![image](https://user-images.githubusercontent.com/105696051/172506997-35b5f48a-003c-4ab2-b5b7-72494fa79dd3.png)
+
 ## 5. VIDEO:
 ## 6. CONCLUSIONES:
 * La ley de corriente de Kirchhoff es de gran ayuda para entender el método del voltaje en nodos.
