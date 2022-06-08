@@ -24,8 +24,6 @@ A continuación se va a hacer los cálculos utilizando la ley de corrientes de K
 ![resultado1](https://user-images.githubusercontent.com/105671364/172508710-fd3a3282-34ae-4c95-9459-a1a4e5034f01.jpg)
 
 
-![image](https://user-images.githubusercontent.com/105696051/172507248-157325c7-d310-4a23-a18b-202ee00ee710.png)
-
 Se mide la corriente de manera práctica.
 
 ![image](https://user-images.githubusercontent.com/105696051/172506511-452816bf-15c7-4bcc-93f5-5e877df11f7f.png)
