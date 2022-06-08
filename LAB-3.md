@@ -18,11 +18,15 @@ En el siguiente circuito mixto lo primero que se va a hacer es identificar los n
 
 ![image](https://user-images.githubusercontent.com/105696051/172501652-feb632a5-2b0c-4a53-8f9d-d291ff8343e1.png)
 
-A continuación se va a hacer los calculos utilizando la ley de corrientes de Kirchhoff para hallar los dos voltajes.
+A continuación se va a hacer los cálculos utilizando la ley de corrientes de Kirchhoff para hallar los dos voltajes.
 
 ![image](https://user-images.githubusercontent.com/105696051/172506192-0e3117d5-d200-4f1c-8a06-3b7a6d6a947a.png)
 
-Se resuelve el sistema de ecuaciones reemplazando en una aplicación web que resuelve estos problemas.
+Se mide la corriente de manera práctica.
+
+![image](https://user-images.githubusercontent.com/105696051/172506511-452816bf-15c7-4bcc-93f5-5e877df11f7f.png)
+
+![image](https://user-images.githubusercontent.com/105696051/172506532-564b0205-7f1e-41fe-b343-6f9747296bf9.png)
 
 
 ## 4. RESPUESTA A INTERROGANTES Y CÁLCULO DEL ERROR:
