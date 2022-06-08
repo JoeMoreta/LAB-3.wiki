@@ -50,4 +50,5 @@ Para dar las respuestas a las interrogantes confirmamos los resultados con el si
 * La ley de corriente de Kirchhoff es de gran ayuda para entender el método del voltaje en nodos.
 * Los voltajes obtenidos en cada nodo no siempre van a ser precisos, sin embargo todos sus valores son muy similares.
 ## 7. BIBLIOGRAFÍA:
-- https://www.canva.com/design/DAFC8ANEMBc/8UZaVNuaqeDRpgxsUKbaXQ/edit?layoutQuery=mapa+conceptual
+- https://www.canva.com/design/DAFC8ANEMBc/8UZaVNuaqeDRpgxsUKbaXQ/edit?layoutQuery=mapa+conceptual+
+- http://diccionario.sensagent.com/Nodo%20(circuitos)/es-es/
